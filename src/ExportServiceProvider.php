@@ -25,9 +25,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\XlsxExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'Apie\\Export\\ExportInterface',
               ),
             )
@@ -44,9 +44,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\CsvExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'Apie\\Export\\ExportInterface',
               ),
             )
@@ -63,9 +63,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\ZippedCsvExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'Apie\\Export\\ExportInterface',
               ),
             )
@@ -82,9 +82,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\OdsExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'Apie\\Export\\ExportInterface',
               ),
             )
@@ -101,9 +101,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\ChainedExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'apie.context',
               ),
             )
@@ -124,9 +124,9 @@ class ExportServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Export\EntityExport::class,
-            array (
-              0 => 
-              array (
+            array(
+              0 =>
+              array(
                 'name' => 'apie.context',
               ),
             )
